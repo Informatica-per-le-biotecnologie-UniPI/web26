@@ -1,8 +1,9 @@
 ---
 type: lecture
 date: 2026-11-02T10:30:00
-title: Valori ed espressioni
+title: "Valori ed espressioni"
 lecture_type: Lezione
+notes: " "
 thumbnail: /static_files/presentations/lec.jpg
 hide_from_calendar: false
 links:

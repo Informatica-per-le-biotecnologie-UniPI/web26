@@ -7,8 +7,9 @@ for i, row in df.iterrows():
     base = f"""---
 type: lecture
 date: {row['date']}
-title: {row['lecture']}
+title: \"{row['lecture']}\"
 lecture_type: {row['lecture_type']}
+notes: \"{row['lecture_notes']}\"
 thumbnail: /static_files/presentations/lec.jpg
 hide_from_calendar: false
 """

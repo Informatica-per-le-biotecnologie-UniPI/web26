@@ -1,8 +1,9 @@
 ---
 type: lecture
 date: 2026-10-28T10:30:00
-title: Introduzione e valori
+title: "Introduzione e valori"
 lecture_type: Lezione
+notes: " "
 thumbnail: /static_files/presentations/lec.jpg
 hide_from_calendar: false
 links:
