@@ -280,13 +280,6 @@ Dato un plot, lo puoi salvare in HTML (da aprire con un web browser), o PNG (imm
 - **Distanza Manhattan.** Distanza percorsa nello spazio da un punto A a un punto B ([definizione](https://en.wikipedia.org/wiki/Taxicab_geometry)).
 - **Distanza Euclidea.** Distanza percorsa nello spazio da un punto A a un punto B ([definizione](https://en.wikipedia.org/wiki/Euclidean_distance)).
 
-Generazione progetti: https://gemini.google.com/share/d/1KYEs1yrla8aTuLk8HJP6WTxpibbbceFS?usp=sharing
-
-- **Codone.** Sequenza consecutiva di tre basi nel genoma, in una qualsiasi posizione. I codoni non si sovrappongono, e.g., `ABCDEF` ha codoni `ABC` e `DEF`, ma non `BCD`.
-- **Distanza Manhattan.** Distanza percorsa nello spazio da un punto A a un punto B ([definizione](https://en.wikipedia.org/wiki/Taxicab_geometry)).
-- **Distanza Euclidea.** Distanza percorsa nello spazio da un punto A a un punto B ([definizione](https://en.wikipedia.org/wiki/Euclidean_distance)).
-
-
 ### 1 - Crowding 
 
 Considera la vasca come una griglia `(x, y, z)` di dimensioni `5 x 4 x 2`, in cui gli assi originali sono ridotti a celle di ugual misura. E.g., con una vasca di misure (20, 12, 6), le singole celle hanno misure (4, 3, 3). In ogni secondo, una singola cella ha un numero di killifish che vi risiedono, e pertanto una proporzione rispetto al numero totale di killifish vivi in quel secondo.
