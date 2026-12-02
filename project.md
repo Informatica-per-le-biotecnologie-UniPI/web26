@@ -408,3 +408,13 @@ Mostra i tuoi risultati con un bar plot.
 Considera la vasca come una griglia `5 x 4 x 2` in cui gli assi sono ridotti a celle di ugual misura. E.g., con una vasca di misure (20, 12, 6), le singole celle hanno misure (4, 3, 3). Dati due killifish `A` e `B`, `B` segue `A` se si trova nella stessa cella nello stesso momento. Il numero di volte in cui questo accade costituisce lo *stalking index* di `B` verso `A`.
 
 Calcola lo stalking index tra 10 killifish scelti randomicamente. Mostra i risultati in un bar plot.
+
+---
+
+### 13 - Killillillifish
+
+Alcuni killifish mostrano segni di invecchiamento riscontrabili in codoni ripetuti consecutivamente nel genoma, e.g., `ACTTGCTGCTGCTTC` in cui `TGC` si ripete 3 volte di seguito. Il *coefficiente di ripetizione* e' il numero di codoni che si ripetono consecutivamente moltiplicato per il numero di codoni ripetuti. E.g., in `ACTTGCTGCTGCTTC`, il codone `TGC` si ripete 3 volte, ed e' l'unico a ripetersi: 3 * 1 = 3; in `ACTACTTGCTGC`, il codone `ACT` si ripete due volte, cosi' come il codone `TGC`: 2 * 2 = 4.
+
+Considerando il coefficiente di ripetizione di ogni killifish, calcola il coefficiente minimo di ogni stirpe. Mostra i risultati in un bar plot.
+
+
