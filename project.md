@@ -417,4 +417,40 @@ Alcuni killifish mostrano segni di invecchiamento riscontrabili in codoni ripetu
 
 Considerando il coefficiente di ripetizione di ogni killifish, calcola il coefficiente minimo di ogni stirpe. Mostra i risultati in un bar plot.
 
+---
 
+### 14 - Speedster
+
+Considera finestre giornaliere di 24 ore, e distanza Manhatann. Calcola la velocita' di ogni killifish (distanza percorsa tra un secondo e il successivo), e trova il killifish che ha avuto velocita' massima ogni giorno.
+
+Calcola il numero di volte in cui ogni killifish e' stato il piu' rapido della giornata. Mostra i risultati in uno scatter plot: sull'asse `x`, il numero di giorni di vita del killifish, sull'asse `y` il suo numero di vittorie.
+
+---
+
+### 15 - The new generation
+
+All'interno di una stirpe, calcola per ogni codone presente in almeno uno dei suoi killifish, e la sua frequenza in tutta la stirpe. Ordinali per frequenza, e mostra i risultati dei 5 codoni piu' frequenti in un bar plot per ogni stirpe.
+
+---
+
+### 16 - Linee
+
+Considera la vasca come una griglia `(x, y, z)` di dimensioni `5 x 4 x 1`, in cui gli assi originali sono ridotti a celle di ugual misura. E.g., con una vasca di misure (20, 12, 6), le singole celle hanno misure (4, 3, 3). Nota che con `z = 1`, l'asse `z` viene ignorato, e la vasca ridotta a due dimensioni. I killifish si possono disporre su tale griglia su delle linee che vanno da un estremo all'altro, e.g., occupando la prima riga della griglia, la seconda colonna, etc. Considera solo linee parallele agli assi, i.e., nessuna linea obliqua.
+
+Calcola il numero di volte in cui ogni possibile linea (righe da 1 a 4, colonne da 1 a 5) appare. Mostra i risultati in un bar plot.
+
+---
+
+### 17 - Love in the aquarium
+
+Considera la vasca come una griglia `(x, y, z)` di dimensioni `5 x 4 x 2`, in cui gli assi originali sono ridotti a celle di ugual misura. E.g., con una vasca di misure (20, 12, 6), le singole celle hanno misure (4, 3, 3). Quando due killifish di sesso diverso si trovano nella stessa cella, sono ad un appuntamento romantico. Considerando ogni istanza in cui questo succede, calcola l'indice di amore di ogni coppia di killifish come il numero di istanze in cui i due killifish sono in un appuntamento insieme.
+
+Mostra i risultati in un bar plot, considerando solo le top-10 coppie per indice.
+
+---
+
+### 18 - Nottambuli
+
+Alcuni killifish soffrono di nottambulismo, e nelle fasi di buio si muovono come se fosse giorno. Per ogni killifish, crea un "indice di nottambulismo" che misura il rapporto tra il movimento totale (con distanza euclidea) diurno e quello notturno.
+
+Mostra i risultati in un bar plot, ordinando i killifish per tale indice.
