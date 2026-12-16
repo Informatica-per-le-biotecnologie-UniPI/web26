@@ -180,6 +180,8 @@ Questi file contengono informazioni su genomi, condizioni sperimentali, e movime
 ### Librerie
 Per svolgere il progetto, avrai bisogno di usare alcuni moduli, `pandas` e `bokeh`. Puoi installarli dall'interfaccia grafica di Pycharm ([guida online](https://www.jetbrains.com/help/pycharm/installing-uninstalling-and-upgrading-packages.html)).
 
+Nota: in caso di scelte randomiche, il modulo [random](https://docs.python.org/3/library/random.html) di python (incluso automaticamente, non richiede installazione, ma un semplice `import random`) fornisce funzioni utili.
+
 
 #### pandas
 `pandas` permette di leggere, manipolare, e salvare diversi tipi di dati. La classe di interesse è `pandas.DataFrame`, che definisce una tabella con righe e colonne. Le prime sono indicizzate da un indice e/o numero di riga, mentre le seconde dal nome della colonna.
